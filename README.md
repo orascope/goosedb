@@ -7,6 +7,19 @@ that speaks the PostgreSQL wire protocol.
 > This repository contains release binaries, installation notes and the
 > license terms only. The source code is not published.
 
+## The evaluation is the full product
+
+The binary you download here is **exactly the same binary** that our paying
+customers run in production. There is no separate "trial build".
+
+- **No feature limits** — every Standard and Enterprise feature, including
+  vector database and AI, works without a license.
+- **No time limit** — the evaluation never expires and never stops working.
+- **No connection, data size or performance caps.**
+
+The only difference is that, without a license, GooseDB shows
+**Evaluation only** and may not be used in production.
+
 ## Editions
 
 One binary per platform covers every edition. The edition is decided by the
@@ -14,7 +27,7 @@ license file you install, not by a different download.
 
 | Edition | License | Intended use |
 |---|---|---|
-| **Evaluation** | none required | Evaluation, development and testing. All features are enabled and there is no time limit. Production use is not permitted. |
+| **Evaluation** | none required | Evaluation, development and testing. Same binary as Standard and Enterprise, with every feature enabled and no time limit. Production use is not permitted. |
 | **Standard** | purchased | Production use: SQL engine, external databases (including Trino), DuckLake, segmented database files, data masking, replication, auditing and the web console. |
 | **Enterprise** | purchased | Everything in Standard, plus vector database, AI features and zero-downtime hot swap. |
 
@@ -63,7 +76,8 @@ psql -h 127.0.0.1 -p 1234 -U gooseadmin goosedb
 3. Optionally rename the binary — licensed installations may use any name;
    `goosedb_std` or `goosedb_ent` are suggested.
 
-Your data stays where it is. No reinstall or data migration is needed.
+Because it is the same binary, there is nothing to download or reinstall.
+Your data stays where it is and no migration is needed.
 
 If a paid license expires, GooseDB keeps running with all features and logs a
 warning until the license is renewed.
