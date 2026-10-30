@@ -3,6 +3,8 @@
 Official binary distribution of **GooseDB**, an analytical database server
 that speaks the PostgreSQL wire protocol.
 
+Website: **[www.goosedb.net](https://www.goosedb.net)**
+
 > **GooseDB is free to download, but it is not open source.**
 > This repository contains release binaries, installation notes and the
 > license terms only. The source code is not published.
@@ -89,7 +91,7 @@ checks run entirely on your machine.
 
 ## Documentation
 
-- User manual: _to be published_
+- Website and user manual: [www.goosedb.net](https://www.goosedb.net)
 - Release notes: see each entry under [Releases](../../releases)
 
 ## License
@@ -100,6 +102,6 @@ Use of GooseDB is governed by the GooseDB End User License Agreement in
 ## Support and contact
 
 - Bug reports and questions: [Issues](../../issues)
-- Sales and licensing: _contact to be announced_
+- Sales and licensing: [www.goosedb.net](https://www.goosedb.net)
 
 Copyright © Orascope. All rights reserved.
