@@ -33,8 +33,13 @@ license file you install, not by a different download.
 | **Standard** | purchased | Production use: SQL engine, external databases (including Trino), DuckLake, segmented database files, data masking, replication, auditing and the web console. |
 | **Enterprise** | purchased | Everything in Standard, plus vector database, AI features and zero-downtime hot swap. |
 
-While no license is installed, GooseDB marks itself as **Evaluation only** in
-the startup log, the web console, client connection notices and `version()`.
+While no license is installed, GooseDB marks itself as **Evaluation only**,
+with a link to the license terms, in:
+
+- the first line of the server log on every start (cannot be turned off),
+- the web console banner,
+- a notice on every client connection,
+- the result of `SELECT version()`.
 
 ## Download
 
@@ -54,15 +59,11 @@ shasum -a 256 goosedb_<version>_<os>_<arch>.tar.gz
 
 ## Quick start (Evaluation)
 
-The evaluation binary must be named `goosedb_evaluation`, optionally followed
-by a suffix such as `goosedb_evaluation_20281025`. Under any other name the
-server refuses to start without a license.
-
 ```sh
 tar xzf goosedb_<version>_<os>_<arch>.tar.gz
 cd goosedb_<version>_<os>_<arch>
-./goosedb_evaluation init
-./goosedb_evaluation start
+./goosedb init
+./goosedb start
 ```
 
 Then connect with any PostgreSQL client:
@@ -75,8 +76,6 @@ psql -h 127.0.0.1 -p 1234 -U gooseadmin goosedb
 
 1. Purchase a Standard or Enterprise license.
 2. Install the license file you receive (see the manual, "License" appendix).
-3. Optionally rename the binary — licensed installations may use any name;
-   `goosedb_std` or `goosedb_ent` are suggested.
 
 Because it is the same binary, there is nothing to download or reinstall.
 Your data stays where it is and no migration is needed.
