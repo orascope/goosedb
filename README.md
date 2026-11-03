@@ -19,8 +19,9 @@ customers run in production. There is no separate "trial build".
 - **No time limit** — the evaluation never expires and never stops working.
 - **No connection, data size or performance caps.**
 
-The only difference is that, without a license, GooseDB shows
-**Evaluation only** and may not be used in production.
+The only differences are that, without a license, GooseDB shows
+**Evaluation only**, must run under the executable name `goosedb_evaluation`,
+and may not be used in production.
 
 ## Editions
 
@@ -62,9 +63,13 @@ shasum -a 256 goosedb_<version>_<os>_<arch>.tar.gz
 ```sh
 tar xzf goosedb_<version>_<os>_<arch>.tar.gz
 cd goosedb_<version>_<os>_<arch>
-./goosedb init
-./goosedb start
+./goosedb_evaluation init
+./goosedb_evaluation start
 ```
+
+Without a license, the server starts only when the executable is named
+`goosedb_evaluation` or `goosedb_evaluation_<suffix>` (for example
+`goosedb_evaluation_2028102`). Under any other name, `start` is refused.
 
 Then connect with any PostgreSQL client:
 
@@ -78,6 +83,7 @@ psql -h 127.0.0.1 -p 1234 -U gooseadmin goosedb
 2. Install the license file you receive (see the manual, "License" appendix).
 
 Because it is the same binary, there is nothing to download or reinstall.
+Once a license is applied you may rename the executable freely.
 Your data stays where it is and no migration is needed.
 
 If a paid license expires, GooseDB keeps running with all features and logs a
