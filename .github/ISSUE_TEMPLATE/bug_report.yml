@@ -1,0 +1,31 @@
+name: Bug report
+description: Something in GooseDB does not work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Remove passwords, host names and customer data.
+        For security problems use the Security tab instead.
+        한국어로 쓰셔도 됩니다.
+  - type: input
+    id: version
+    attributes:
+      label: Version and platform
+      placeholder: output of the version command, OS and CPU
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The smallest SQL or commands that show the problem
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+      description: Include the full error message and SQLSTATE
+    validations:
+      required: true

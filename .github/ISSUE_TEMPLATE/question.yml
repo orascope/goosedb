@@ -1,0 +1,11 @@
+name: Question
+description: Ask about usage, features or the free edition
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: This issue is public. 한국어로 쓰셔도 됩니다.
+    validations:
+      required: true

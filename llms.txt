@@ -1,0 +1,18 @@
+# GooseDB
+
+> Analytical database server that speaks the PostgreSQL wire protocol, with vector search, queries over other databases, AI functions and a built-in MCP server. Proprietary, not open source. No source code here. No public download yet; the first binary release is expected in 2027.
+
+## Start here
+
+- [Agent instructions](https://raw.githubusercontent.com/orascope/goosedb/main/AGENTS.md): availability, how to connect, what not to guess
+- [README](https://raw.githubusercontent.com/orascope/goosedb/main/README.md): features, status, planned terms of the free edition
+
+## Guides
+
+- [Overview](https://raw.githubusercontent.com/orascope/goosedb/main/docs/overview.md): what the server offers and which tool to use
+- [SQL dialect](https://raw.githubusercontent.com/orascope/goosedb/main/docs/sql_dialect.md): what PostgreSQL syntax works and what to write instead
+- [Analytics](https://raw.githubusercontent.com/orascope/goosedb/main/docs/analytics.md): aggregation, window functions, partitions
+- [Federation](https://raw.githubusercontent.com/orascope/goosedb/main/docs/federation.md): querying other databases
+- [Vector](https://raw.githubusercontent.com/orascope/goosedb/main/docs/vector.md): similarity and keyword search
+- [AI functions](https://raw.githubusercontent.com/orascope/goosedb/main/docs/ai.md): text-to-SQL, summaries, embeddings
+- [Errors](https://raw.githubusercontent.com/orascope/goosedb/main/docs/errors.md): which errors to fix and which to report
