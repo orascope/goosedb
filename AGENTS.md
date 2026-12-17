@@ -22,4 +22,4 @@ www.goosedb.net are the official sources.
 ## License
 
 GooseDB is proprietary, not open source. The README lists the planned terms of
-the free edition. They are not binding until a release ships a `LICENSE` file.
+GooseDB Free. They are not binding until a release ships a `LICENSE` file.

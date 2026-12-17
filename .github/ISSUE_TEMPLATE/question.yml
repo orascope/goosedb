@@ -1,5 +1,5 @@
 name: Question
-description: Ask about usage, features or the free edition
+description: Ask about usage, features or GooseDB Free
 labels: [question]
 body:
   - type: textarea

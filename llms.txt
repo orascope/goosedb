@@ -5,7 +5,7 @@
 ## Start here
 
 - [Agent instructions](https://raw.githubusercontent.com/orascope/goosedb/main/AGENTS.md): availability, how to connect, what not to guess
-- [README](https://raw.githubusercontent.com/orascope/goosedb/main/README.md): features, status, planned terms of the free edition
+- [README](https://raw.githubusercontent.com/orascope/goosedb/main/README.md): features, status, planned editions and terms of GooseDB Free
 
 ## Guides
 

@@ -26,10 +26,23 @@ Official website: **[www.goosedb.net](https://www.goosedb.net)** · [한국어](
 - **MCP server built in** — agents list tables, run queries and read the same
   guides as in [`docs/`](docs/overview.md).
 
-## Planned terms of the free edition
+## Planned editions
 
-GooseDB is proprietary software. It is free to use within the limit below, but
-it is not open source and the source code is not published.
+One binary per platform serves both editions. Without a license key it runs as
+GooseDB Free; with a key it runs as GooseDB Enterprise.
+
+| | GooseDB Free | GooseDB Enterprise |
+|---|---|---|
+| Features | all | all |
+| Commercial production use | yes | yes |
+| Sessions per instance | 10 client + 2 admin/MCP | as licensed |
+| Technical support | no | yes |
+| License key | not needed | required |
+
+## Planned terms of GooseDB Free
+
+GooseDB is proprietary software. GooseDB Free costs nothing within the limit
+below, but it is not open source and the source code is not published.
 
 - Free for any use, including commercial production and embedding in products
   you sell.
