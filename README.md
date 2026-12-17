@@ -41,8 +41,8 @@ it is not open source and the source code is not published.
 - A separate agreement is needed to offer GooseDB itself as a hosted database
   or to resell it as a standalone database.
 
-**This is a summary of a plan, not a license.** The terms are under legal
-review and may change. The `LICENSE` file shipped with the first public release
+**This is a summary of a plan, not a license.** The terms may change before
+the first release. The `LICENSE` file shipped with the first public release
 will be the only binding text.
 
 ## Planned platforms
