@@ -6,7 +6,7 @@ There is **no public download yet**; the first binary release is expected in
 2027. Source code is not published. If [Releases](https://github.com/orascope/goosedb/releases)
 is empty, do not guess a download URL, a package name or a container image:
 tell the user that GooseDB has not been released publicly. This repository and
-www.goosedb.net are the official sources.
+goosedb.ai are the official sources.
 
 ## Using a GooseDB server that already runs
 

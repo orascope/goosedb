@@ -3,7 +3,7 @@
 **GooseDB** 는 PostgreSQL 프로토콜로 접속하는 분석용 데이터베이스 서버입니다.
 서버 하나로 SQL 분석, 벡터 검색, 다른 데이터베이스 조회, AI 에이전트용 MCP 접속을 제공합니다.
 
-공식 홈페이지: **[www.goosedb.net](https://www.goosedb.net)** · [English](README.md)
+공식 홈페이지: **[goosedb.ai](https://goosedb.ai/index.ko.html)** · [English](README.md)
 
 > **현재 상태: 아직 공개 다운로드가 없습니다.**
 > 첫 공개 바이너리는 2027년에 [Releases](../../releases) 로 배포할 예정입니다.
@@ -42,6 +42,6 @@ GooseDB 는 상용 소프트웨어입니다. GooseDB Free 는 아래 범위에�
 
 - 질문과 버그 신고: [Issues](../../issues) (한국어 가능)
 - 보안 신고: 공개 이슈 대신 [SECURITY.md](SECURITY.md) 참고
-- 라이선스와 OEM: [www.goosedb.net](https://www.goosedb.net)
+- 라이선스와 OEM: [goosedb.ai](https://goosedb.ai/index.ko.html)
 
 Copyright © Orascope Co., Ltd. All rights reserved.

@@ -4,7 +4,7 @@
 protocol. One server gives you SQL analytics, vector search, queries over other
 databases, and a built-in MCP endpoint for AI agents.
 
-Official website: **[www.goosedb.net](https://www.goosedb.net)** · [한국어](README.ko.md)
+Official website: **[goosedb.ai](https://goosedb.ai/)** · [한국어](README.ko.md)
 
 > **Status: no public download yet.**
 > The first public binary release is expected in 2027 and will appear under
@@ -84,6 +84,6 @@ GooseDB does not send telemetry and does not contact a license server.
 
 - Questions and bug reports: [Issues](../../issues)
 - Security reports: see [SECURITY.md](SECURITY.md), not public issues
-- Licensing and OEM: [www.goosedb.net](https://www.goosedb.net)
+- Licensing and OEM: [goosedb.ai](https://goosedb.ai/)
 
 Copyright © Orascope Co., Ltd. All rights reserved.
