@@ -7,7 +7,7 @@ databases, and a built-in MCP endpoint for AI agents.
 Official website: **[goosedb.ai](https://goosedb.ai/)** · [한국어](README.ko.md)
 
 > **Status: no public download yet.**
-> The first public binary release is expected in 2027 and will appear under
+> The first public binary release is expected in mid-February 2027 and will appear under
 > [Releases](../../releases). Until then this repository holds documentation
 > and the issue tracker. It does not contain source code and never will.
 
